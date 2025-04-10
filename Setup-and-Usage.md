@@ -4,6 +4,7 @@
 ![{6A60F884-2332-403E-AF0A-D6C5D3A25D49}](https://github.com/user-attachments/assets/5c71d47f-a513-4112-9cc3-806afedae026)
 
 2. select any stereo audio source in your scene and add STIR as a `filter`
+> currently, only `stereo` (2-channel) sources are supported; this may change in the future
 3. add a new `source` to your scene - STIR will have registered a new source type called `stir_output`
 
 ![{268DBD77-4011-44B2-91B2-9A13419F12AC}](https://github.com/user-attachments/assets/0e19a1b0-2c9e-4879-8c4e-28563423f496)
