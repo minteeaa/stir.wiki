@@ -1,4 +1,4 @@
-#installing STIR
+# installing STIR
 1. grab the latest [release](https://github.com/minteeaa/stir/releases)
 2. locate and open your OBS installation directory
 3. drag and drop (or extract) the `obs-plugins` folder from the release into the installation directory 
