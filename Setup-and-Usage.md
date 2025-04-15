@@ -1,3 +1,10 @@
+#installing STIR
+1. grab the latest [release](https://github.com/minteeaa/stir/releases)
+2. locate and open your OBS installation directory
+3. drag and drop (or extract) the `obs-plugins` folder from the release into the installation directory 
+> there should be an existing `obs-plugins` folder present, this is normal
+4. launch OBS
+
 # using STIR
 1. the `channels` under the `Audio` tab of your settings should be set to `5.1` - STIR will not enable itself otherwise
 
