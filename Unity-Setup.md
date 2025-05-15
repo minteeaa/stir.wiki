@@ -30,7 +30,7 @@ currently, the channel layout is as follows:
 ### details
 * channels `0` and `1` receive the original, unedited `left` and `right` channels of the input source
 * channel `2` takes the `left` channel, applies a combination of lowpass and highpass to isolate a frequency range
-* channel `3` is unused
+* channel `3` is unused (refer to the footnote)
 * channel `4` takes the `left` channel, applies a lowpass filter and an optional tremolo LFO
 * channel `5` takes the `left` channel and applies a highpass filter
 
