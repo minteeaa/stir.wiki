@@ -1,0 +1,35 @@
+# rundown
+this utilizes AVPro's ability to ingest and decode 6-channel audio separately per audio source, we export each filter to a single track and use AVPro to control which sources get which audio
+
+# usage
+* locate (or add) a `VRC AVPro Video Speaker` component attached to an `Audio Source`
+* use the `Mode` dropdown to assign a channel to the selected speaker
+
+![image](https://github.com/user-attachments/assets/c47c9b40-db46-4044-ad65-fce9b2c95c9d)
+
+
+# channel layout
+> this channel layout **will** be customizable in the future, this information is **highly volatile**
+
+### layout
+currently, the channel layout is as follows:
+
+| channel   | response          | AVPro mode   |
+|-----------|-------------------|--------------|
+| 0         | `left [mono]`     | `Mono Left`  |
+| 1         | `left [right]`    | `Mono Right` |
+| 2         | `mids (bandpass)` | `Three`      |
+| 3         | `none`            | `Four`       |
+| 4         | `lowpass`         | `Five`       |
+| 5         | `highpass`        | `Six`        |
+
+### details
+* channels `0` and `1` receive the original, unedited `left` and `right` channels of the input source
+* channel `2` takes the `left` channel, applies a combination of lowpass and highpass to isolate a frequency range
+* channel `3` is unused
+* channel `4` takes the `left` channel, applies a lowpass filter and an optional tremolo LFO
+* channel `5` takes the `left` channel and applies a highpass filter
+
+### footnote
+* the `Stereo Mix` AVPro mode is a mix of channels `0` and `1` and cannot be edited manually
+* channel `3` does not receive audio due to AVPro applying its own in-built lowpass filter upon runtime; it has been tested but it sounds like bass played through a glass of water
