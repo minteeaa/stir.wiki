@@ -21,7 +21,7 @@ currently, the channel layout is as follows:
 | channel   | response          | AVPro mode   |
 |-----------|-------------------|--------------|
 | 0         | `left [mono]`     | `Mono Left`  |
-| 1         | `left [right]`    | `Mono Right` |
+| 1         | `right [mono]`    | `Mono Right` |
 | 2         | `mids (bandpass)` | `Three`      |
 | 3         | `none`            | `Four`       |
 | 4         | `lowpass`         | `Five`       |
