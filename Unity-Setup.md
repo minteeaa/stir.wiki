@@ -1,7 +1,7 @@
 # rundown
 this utilizes AVPro's ability to ingest and decode 6-channel audio separately per audio source, we export each filter to a single track and use AVPro to control which sources get which audio
 
-> Unity Audio has **not** been tested and is likely not to work
+> Unity Audio has **not** been tested and is likely not to work, AVPro is generally a better choice in every circumstance
 
 # usage
 * locate (or add) a `VRC AVPro Video Speaker` component attached to an `Audio Source`
