@@ -34,6 +34,8 @@ currently, the channel layout is as follows:
 * channel `4` takes the `left` channel, applies a lowpass filter and an optional tremolo LFO
 * channel `5` takes the `left` channel and applies a highpass filter
 
+> while all of these channels ingest the `left` channel, it is important to remember each channel is `mono` and will not be panned left or right by STIR or OBS
+
 ### footnote
 * the `Stereo Mix` AVPro mode is a mix of channels `0` and `1` and cannot be edited manually
 * channel `3` does not receive audio due to AVPro applying its own in-built lowpass filter upon runtime; it has been tested but it sounds like bass played through a glass of water
