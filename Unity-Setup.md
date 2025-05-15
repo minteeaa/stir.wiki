@@ -37,3 +37,4 @@ currently, the channel layout is as follows:
 ### footnote
 * the `Stereo Mix` AVPro mode is a mix of channels `0` and `1` and cannot be edited manually
 * channel `3` does not receive audio due to AVPro applying its own in-built lowpass filter upon runtime; it has been tested but it sounds like bass played through a glass of water
+* 7.1 channel audio is *technically* supported as AVPro does expose two extra channels; this may become a feature in the future
