@@ -15,6 +15,8 @@ this utilizes AVPro's ability to ingest and decode 6-channel audio separately pe
 # channel layout
 > this channel layout **will** be customizable in the future, this information is **highly volatile**
 
+***
+
 ### layout
 currently, the channel layout is as follows:
 
@@ -35,6 +37,8 @@ currently, the channel layout is as follows:
 * channel `5` takes the `left` channel and applies a highpass filter
 
 > while all of these channels ingest the `left` channel, it is important to remember each channel is `mono` and will not be panned left or right by STIR or OBS
+
+***
 
 ### footnote
 * the `Stereo Mix` AVPro mode is a mix of channels `0` and `1` and cannot be edited manually
