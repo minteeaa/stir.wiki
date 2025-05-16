@@ -13,7 +13,7 @@ this utilizes AVPro's ability to ingest and decode 6-channel audio separately pe
 
 
 # channel layout
-> [!IMPORTANT]
+> [!NOTE]
 > this channel layout **will** be customizable in the future, this information is **highly volatile**
 
 ***
