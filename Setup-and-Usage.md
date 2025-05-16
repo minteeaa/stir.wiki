@@ -31,7 +31,7 @@ you may find the default audio bitrate (`320`) is low and sounds compressed in V
 ![image](https://github.com/user-attachments/assets/1cc974c9-44f6-4a84-b67a-7b04f98eef82)
 
 > [!IMPORTANT]  
-> when streaming into VRChat at Track bitrates higher than `320`, do **not** use RTSPT or RTMP; **only** use MPEG-TS
+> when streaming into VRChat at Track bitrates higher than `320` using VRCDN, do **not** use RTSPT or RTMP; **only** use MPEG-TS
 
 ***
 
