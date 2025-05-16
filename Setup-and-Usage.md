@@ -26,7 +26,7 @@ STIR should now be applied and working; any modifications to the filter UI will 
 ***
 
 ### audio bitrate
-you may find the default audio bitrate (`320`) is low and sounds compressed in VRChat; to remedy this, set the audio bitrate of the Track STIR uses to something larger (800 is recommended)
+you may find the default audio bitrate (`320`) is low and sounds compressed in VRChat; to remedy this, set the audio bitrate of the Track STIR uses to something larger (`800` is recommended)
 
 ![image](https://github.com/user-attachments/assets/1cc974c9-44f6-4a84-b67a-7b04f98eef82)
 
