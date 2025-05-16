@@ -1,5 +1,3 @@
-> there will eventually be preset UnityPackages for both ProTV and VideoTXL, check back soon for those!
-
 # rundown
 this utilizes AVPro's ability to ingest and decode 6-channel audio separately per audio source, we export each filter to a single track and use AVPro to control which sources get which audio
 
