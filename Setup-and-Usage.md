@@ -6,6 +6,9 @@
 4. launch OBS
 
 # using STIR
+> [!NOTE]
+> it is recommended to create a new OBS profile for STIR - these settings will not be handled correctly on a non-STIR video player
+
 1. the `channels` under the `Audio` tab of your settings should be set to `5.1` - STIR will not enable itself otherwise
 
 ![{6A60F884-2332-403E-AF0A-D6C5D3A25D49}](https://github.com/user-attachments/assets/5c71d47f-a513-4112-9cc3-806afedae026)
