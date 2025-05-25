@@ -23,7 +23,7 @@
 
 ![{D9D2AD38-610F-47A9-AE1C-A76876D85418}](https://github.com/user-attachments/assets/0ce5f960-45c2-469b-b4fe-dc7a3cde8670)
 
-# post-setup
+# post-setup (+ troubleshooting)
 STIR should now be applied and working; any modifications to the filter UI will update immediately to the source
 
 ***
