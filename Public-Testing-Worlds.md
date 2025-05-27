@@ -1,0 +1,6 @@
+to get a feel, to test if you've installed correctly, for whatever reason; there are worlds with STIR implementations you can try
+
+---
+
+* [The Bossa Nova Lounge](https://vrchat.com/home/world/wrld_b8c7eb68-354a-4ec0-a9e4-68e88e2bcad9)
+
