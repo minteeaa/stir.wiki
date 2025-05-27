@@ -6,4 +6,4 @@ to get a feel, to test if you've installed correctly, for whatever reason; there
 
 ---
 
-feel free to [open an issue](https://github.com/minteeaa/stir/issues/new/choose) using the `World Submission` template to add to this list
+feel free to [open an issue](https://github.com/minteeaa/stir/issues/new/choose) using the `world addition` template to add to this list, or alternatively request a world to be removed with the `world removal` template
