@@ -1,3 +1,6 @@
+> [!NOTE]
+> there are available preset UnityPackages to streamline installing STIR for your project - [more info here](https://github.com/minteeaa/stir/wiki/Video-Player-Presets)
+
 # rundown
 this utilizes AVPro's ability to ingest and decode 6-channel audio separately per audio source, we export each filter to a single track and use AVPro to control which sources get which audio
 
