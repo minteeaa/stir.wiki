@@ -1,6 +1,4 @@
-these will be add-ons, tips, and further complex configuration that does not tie itself to one specific wiki topic, and is not guaranteed to be constant moving forward; expect the info on this page to change more frequently than the rest of the wiki
-
----
+> these will be add-ons, tips, and further complex configuration that does not tie itself to one specific wiki topic, and is not guaranteed to be constant moving forward; expect the info on this page to change more frequently than the rest of the wiki
 
 # steam audio
 VRChat recently released their `Steam Audio Beta` branch of the game as they slowly integrate the official [Steam Audio](https://valvesoftware.github.io/steam-audio/) modules; STIR is compatible and **it is recommended to configure the Steam Audio components for your project alongside it** - the two are direct beneficiaries of each other and work very well together
