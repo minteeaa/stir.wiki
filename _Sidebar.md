@@ -1,13 +1,17 @@
 ## Usage
-* [Setup](./Usage.Setup.md)
-* [Post Setup](./Usage.Post-Setup.md)
+
+*   [Setup](./Usage.Setup)
+*   [Post Setup](./Usage.Post-Setup)
 
 ## Unity
-* [Setup](./Unity.Setup.md)
+
+*   [Setup](./Unity.Setup)
 
 ## Video Player Presets
-* [ProTV](./Player-Presets.ProTV.md)
+
+*   [ProTV](./Player-Presets.ProTV)
 
 ## Extra
-* [Steam Audio](./Extra.Steam-Audio.md)
-* [Test Worlds](./Extra.Testing-Worlds.md)
+
+*   [Steam Audio](./Extra.Steam-Audio)
+*   [Test Worlds](./Extra.Testing-Worlds)

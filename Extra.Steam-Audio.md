@@ -2,10 +2,13 @@ VRChat released their `Steam Audio Beta` branch of the game as they integrate th
 
 ## integration
 
-- grab and import the latest [Unity plugin for Steam Audio](https://valvesoftware.github.io/steam-audio/downloads.html)
+*   grab and import the latest [Unity plugin for Steam Audio](https://valvesoftware.github.io/steam-audio/downloads.html)
+
 > the importable UnityPackage should be within the `/unity/` folder
-- locate (or add) an `Audio Source`
-- add a `Steam Audio Source` component to it
+
+*   locate (or add) an `Audio Source`
+*   add a `Steam Audio Source` component to it
+
 > it should be noted, as stated above, that VRChat is merging Steam Audio features with the game **over time** and most of the component's features **do not work right now**
 
 from limited testing, we've found `Directivity` and `Attenuation` to function as expected
