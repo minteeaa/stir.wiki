@@ -1,17 +1,18 @@
 ## Usage
 
-*   [Setup](./Usage.Setup)
-*   [Post Setup](./Usage.Post-Setup)
+*   [Getting Started](./Getting-Started)
 
-## Unity
+## Filters
 
-*   [Setup](./Unity.Setup)
+*   [Router](./Filters.Router)
+*   [Gain](./Filters.Gain)
+*   [Lowpass](./Filters.Lowpass)
+*   [Highpass](./Filters.Highpass)
+*   [Tremolo](./Filters.Tremolo)
 
-## Video Player Presets
+## VRChat
 
-*   [ProTV](./Player-Presets.ProTV)
-
-## Extra
-
-*   [Steam Audio](./Extra.Steam-Audio)
-*   [Test Worlds](./Extra.Testing-Worlds)
+*   [World Usage](./VRChat.World-Usage)
+*   [ProTV Preset](./VRChat.ProTV-Preset)
+*   [Steam Audio](./VRChat.Steam-Audio)
+*   [Testing Worlds](./VRChat.Testing-Worlds)
