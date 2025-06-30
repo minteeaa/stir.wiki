@@ -37,3 +37,5 @@ to recieve output, add a new source to the scene of type `STIR Virtual Out`. whe
 the order of the filters does affect the final output, with the exception of the Router. the chain is processed from top to bottom, and can be updated in realtime through the OBS and filter's UI.
 
 any filter can affect a specific channel, selectable via the toggle boxes within the `Channels` section of each filter's UI.
+
+editing the STIR generated source is generally discouraged. standard OBS filters (for example, a limiter) can be applied without issue, but applying STIR filters to a STIR Virtual Out source is not supported and may result in unintended behavior.
