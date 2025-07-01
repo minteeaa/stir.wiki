@@ -16,3 +16,4 @@
 *   [ProTV Preset](./VRChat.ProTV-Preset)
 *   [Steam Audio](./VRChat.Steam-Audio)
 *   [Testing Worlds](./VRChat.Testing-Worlds)
+*   [CDNs](./VRChat.CDNs)
