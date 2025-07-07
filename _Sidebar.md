@@ -9,6 +9,7 @@
 *   [Lowpass](./Filters.Lowpass)
 *   [Highpass](./Filters.Highpass)
 *   [Tremolo](./Filters.Tremolo)
+*   [Echo](./Filters.Echo)
 
 ## VRChat
 
