@@ -1,20 +1,17 @@
 ## Usage
-
-*   [Getting Started](./Getting-Started)
+* [Getting Started](./Getting-Started.md)
 
 ## Filters
-
-*   [Router](./Filters.Router)
-*   [Gain](./Filters.Gain)
-*   [Lowpass](./Filters.Lowpass)
-*   [Highpass](./Filters.Highpass)
-*   [Tremolo](./Filters.Tremolo)
-*   [Echo](./Filters.Echo)
+* [Router](./Filters.Router.md)
+* [Gain](./Filters.Gain.md)
+* [Lowpass](./Filters.Lowpass.md)
+* [Highpass](./Filters.Highpass.md)
+* [Tremolo](./Filters.Tremolo.md)
+* [Echo](./Filters.Echo.md)
 
 ## VRChat
-
-*   [World Usage](./VRChat.World-Usage)
-*   [ProTV Preset](./VRChat.ProTV-Preset)
-*   [Steam Audio](./VRChat.Steam-Audio)
-*   [Testing Worlds](./VRChat.Testing-Worlds)
-*   [CDNs](./VRChat.CDNs)
+* [World Usage](./VRChat.World-Usage.md)
+* [Video Player Presets](./VRChat.Video-Player-Presets.md)
+* [Steam Audio](./VRChat.Steam-Audio.md)
+* [Testing Worlds](./VRChat.Testing-Worlds.md)
+* [CDNs](./VRChat.CDNs.md)
