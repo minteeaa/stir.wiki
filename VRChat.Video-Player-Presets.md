@@ -1,26 +1,26 @@
 > [!NOTE]
-> the latest versions of the preset UnityPackages can be found [here](https://github.com/minteeaa/stir/tree/master/meta/packages)
+> the latest versions of the preset UnityPackages can be found [here](https://codeberg.org/mintea/stir/src/branch/master/meta/packages)
 
 ### VideoTXL
 - locate the prefab in `/Assets/mintea/STIR/VideoTXL`.
 - drag the STIR prefab into the `Audio Manager` component in the TXL video player prefab.
 
-![txl-hierarchy-drag](https://codeberg.org/mintea/stir/raw/branch/master/wiki/img/presets.txl.hierarchy-drag.png)
+![txl-hierarchy-drag](./img/presets.txl.hierarchy-drag.png)
 
 make sure to use the `Update Audio Components` button in the Audio Manager to fully register the preset.
 STIR should now be available as a VideoTXL preset mode, selectable from both the hierarchy and from the in-game UI.
 
-![txl-select-stir](https://codeberg.org/mintea/stir/raw/branch/master/wiki/img/presets.txl.select-stir.png)
+![txl-select-stir](./img/presets.txl.select-stir.png)
 
 ### ProTV
 - locate the prefab in `/Assets/mintea/STIR/ProTV`.
 - drag the STIR prefab into the base hierarchy of the ProTV prefab.
 
-![ptv-hierarchy-drag](https://codeberg.org/mintea/stir/raw/branch/master/wiki/img/presets.ptv.hierarchy-drag.png)
+![ptv-hierarchy-drag](./img/presets.ptv.hierarchy-drag.png)
 
 STIR should now be available as a ProTV preset mode, selectable from both the hierarchy and from the in-game UI.
 
-![ptv-select-stir](https://codeberg.org/mintea/stir/raw/branch/master/wiki/img/presets.ptv.select-stir.png)
+![ptv-select-stir](./img/presets.ptv.select-stir.png)
 
 ### defaults
 it's recommended to relocate and modify the speaker setup to fit your space. the position and falloff settings of these speakers can have a **major** influence on how STIR's filters will be perceived within the area. the preset audio channels can also be changed to accomodate any setup. by default, the intended channel configuration for this preset is:
