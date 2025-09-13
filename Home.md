@@ -1,5 +1,5 @@
 > [!NOTE]
-> the GitHub repository is a **mirror** of the primary repository on [Codeberg](https://codeberg.org/mintea/stir), and this wiki is derived from there. if this wiki is broken in any way, please check Codeberg.
+> the GitHub repository is a **mirror** of the primary repository on [Codeberg](https://codeberg.org/mintea/stir), and the wiki is derived from there. if the GitHub wiki is broken in any way, please check Codeberg first before opening any issues.
 
 welcome to STIR!
 
