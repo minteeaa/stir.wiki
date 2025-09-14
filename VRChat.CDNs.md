@@ -11,4 +11,4 @@ if you decide to use a Track bitrate of greater than 320, you may experience som
 as an event manager for DJ events, you may be inclined to pull DJ's streams on your system and re-stream them. as many DJ-to-VJ setups, pulling the DJ's stream via RTSPT will be the ideal low latency method. 
 
 > [!NOTE]
-> RTSPT (`rtspt://`) is a wrapper of RTSP with TCP transport enabled, and is used for VRChat's video players. for systems or programs that do not support TCP transport, the protocol can safely be truncated to `rtsp://`.
+> RTSPT (`rtspt://`) is a wrapper of RTSP with TCP transport enabled, and is used for VRChat's video players. for systems or programs that do not support TCP transport or the `rtspt` scheme, the protocol can safely be truncated to `rtsp://`.
