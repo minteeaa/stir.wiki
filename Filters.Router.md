@@ -13,10 +13,10 @@ within the Router's settings, you can configure which upmixed channels will reci
 `Stereo Mix` refers to both `left` and `right` channels of audio, averaged together via the formula `(left + right) * 0.5`.
 
 #### mid side encoding
-in 2-channel or more, instead of using `mono left` and `mono right`, the first two channels are set to `mid + side` and `mid + inverted side` (aka `mid - side`); this takes advantage of a phase-reverse of `side` that will function as a typical L/R with an expanded and configurable stereo width.
+> [!NOTE]
+> for the wiki's brevity, this concept is highly simplified. [major mixing has a very good explanation of the concept](<https://majormixing.com/what-is-mid-side-encoding/>) for further understanding.
 
-for the wiki's brevity, this concept is highly simplified.
-[major mixing has a very good explanation of the concept](<https://majormixing.com/what-is-mid-side-encoding/>) for further understanding.
+in 2-channel or more, instead of using `mono left` and `mono right`, the first two channels are set to `mid + side` and `mid + inverted side` (aka `mid - side`); this takes advantage of a phase-reverse of `side` that will function as a typical L/R with an expanded and configurable stereo width.
 
 if `Mid Side Encoding` is enabled, two more options will become available:
 
