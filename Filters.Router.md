@@ -6,6 +6,7 @@ the STIR Router is the core of any chain applied to an audio source, as the STIR
 
 within the Router's settings, you can configure which upmixed channels will recieve specific channels from the source audio stream.
 
+#### standard channels
 `Mono Left` refers to the `left` channel of the source audio.
 
 `Mono Right` refers to the `right` channel of the source audio.
@@ -18,6 +19,7 @@ within the Router's settings, you can configure which upmixed channels will reci
 
 in 2-channel or more, instead of using `mono left` and `mono right`, the first two channels are set to `mid + side` and `mid + inverted side` (aka `mid - side`); this takes advantage of a phase-reverse of `side` that will function as a typical L/R with an expanded and configurable stereo width.
 
+#### mid side channels
 if `Mid Side Encoding` is enabled, two more options will become available:
 
 `Mid + Side` refers to the `Mid` and `Side` channels encoded via the formula `M + kS`.
