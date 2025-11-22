@@ -1,7 +1,7 @@
-STIR has no dedicated installer. installation is as follows.
+STIR has no dedicated installer.
 
 you'll need the latest [release](https://codeberg.org/mintea/stir/releases) zip for your platform.
-> "rolling" releases can be found in the github repo's [actions](https://github.com/minteeaa/stir/actions). bug reports will only be considered for stable and beta (rc) releases.
+> "rolling" releases can be found in the github repo's [actions](https://github.com/minteeaa/stir/actions). bug reports will only be considered for stable and beta (rc) releases. [Codeberg actions](https://codeberg.org/mintea/stir/actions) do not contain Windows builds for the time being.
 
 ### windows
 * locate and open your OBS installation directory.
@@ -9,9 +9,10 @@ you'll need the latest [release](https://codeberg.org/mintea/stir/releases) zip 
 > there might be an existing `obs-plugins/` directory present, this is normal.
 
 ### linux
-obs' plugin directory varies based on user configuration and distro. on many distros, the default is `/usr/lib/obs-plugins/`
+OBS' plugin directory varies based on user configuration and distro. common locations are `/usr/lib/obs-plugins` and `/lib/obs-plugins`.
 * unzip the release.
 * drag and drop `stir.so` using a file explorer, or `cp` the file into the plugin directory from the terminal. you may need root permissions.
+> if you downloaded an artifact from actions, the `.so` file may be within one of the folders.
 
 after installation, you can open OBS and there should be a handful of new filters to use on any audio source.
 
