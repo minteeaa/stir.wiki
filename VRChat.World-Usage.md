@@ -23,5 +23,6 @@ AVPro's channel layout is as follows:
 ### important notes
 
 *   the `Stereo Mix` AVPro mode is a mix of channels `1` and `2` and cannot be edited manually.
-*   channel `4` is affected during runtime by AVPro applying its own in-built lowpass filter; it has been tested but it sounds like bass played through a glass of water. your mileage may vary.
+*   if you are using a **5.1** or higher channel configuration, channel `4` will be affected during runtime by AVPro applying its own in-built lowpass filter; it has been tested but it sounds like bass played through a glass of water. your mileage may vary.
+    * this does not occur on **4-channel (4.0)** or lower configurations.
 *   8-channel audio is *technically* supported as AVPro does expose two extra channels; this may become a feature in the future but currently is limited by decoder support.

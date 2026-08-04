@@ -12,6 +12,5 @@
 ## VRChat
 * [World Usage](./VRChat.World-Usage)
 * [Video Player Presets](./VRChat.Video-Player-Presets)
-* [Steam Audio](./VRChat.Steam-Audio)
 * [Testing Worlds](./VRChat.Testing-Worlds)
 * [CDNs](./VRChat.CDNs)
